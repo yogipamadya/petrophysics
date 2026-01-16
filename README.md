@@ -1,6 +1,7 @@
-# 🛢️ PetroPhysics Pro
+# 🛢️ PetroPhysics
 
 Advanced Petrophysical Analysis Software for Well Log Interpretation
+Vibe Coded by: Yogi Pamadya
 
 ![Python](https://img.shields.io/badge/Python-3.8+-blue)
 ![Streamlit](https://img.shields.io/badge/Streamlit-1.31-red)
